@@ -1,0 +1,12 @@
+1. Closures & Lexical Scoping (Deep Dive)
+2. Prototypal Inheritance & Prototype Chain
+3. this Binding Rules (Mastery Level)
+4. Async JavaScript Mastery
+5. Event Loop, Microtasks & Macrotasks
+6. Generators & Iterators
+7. Proxy & Reflect API
+8. Symbols & Well-Known Symbols
+9. Temporal API (New Standard – 2025+)
+10. Advanced Functional Programming
+11. Memory Management & Performance
+12. Metaprogramming & Decorators (Stage 3 → Likely TC39 2025)
